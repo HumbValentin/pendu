@@ -26,9 +26,9 @@ namespace pendu
     {
         bool partieTerminee = false;
 
-        List<string> mots = new List<string>();
+        List<string> mots;
 
-        Random random = new Random();
+        Random random;
 
         string motAleatoire;
         int lenght;
@@ -39,6 +39,10 @@ namespace pendu
         public MainWindow()
         {
             InitializeComponent();
+
+
+           mots = new List<string>();
+           random = new Random();
 
             // Initialize the timer
             montimer = new DispatcherTimer();
@@ -54,7 +58,7 @@ namespace pendu
                 return;
             }
 
-
+            // Check if the wow.mp3 file exists
             if (!File.Exists(@"Resource/Sound/wow.mp3"))
             {
                 MessageBox.Show("Le fichier son win est introuvable !");
@@ -62,6 +66,7 @@ namespace pendu
                 return;
             }
 
+            // Check if the spongebob-fail.mp3 file exists
             if (!File.Exists(@"Resource/Sound/spongebob-fail.mp3"))
             {
                 MessageBox.Show("Le fichier son fail est introuvable !");
@@ -73,11 +78,13 @@ namespace pendu
 
 
 
-            // Get the path to the Hollow_Mots.txt file
-            mots = File.ReadAllLines(chemin)
+            // Get the path to the Hollow_Mots.txt file (lire un fichier texte, nettoyer son contenu et stocker les mots dans une liste)
+            mots = File.ReadAllLines(chemin) // lire toutes les lignes du fichier texte pour les ranger dans un tableau de chaînes de caractères
                .Where(m => !string.IsNullOrWhiteSpace(m))
-               .Select(m => m.Trim().ToUpper())
-               .ToList();
+               .Select(m => m.Trim().ToUpper()) //On convertit les mots en majuscules pour éviter les problèmes de casse lors de la comparaison avec les lettres choisies par le joueur
+               .ToList(); // on les met dans une liste.
+
+           
 
 
             // Check if the list of words is empty
@@ -201,10 +208,9 @@ namespace pendu
                 playMamusique.Open(uri);
                 playMamusique.Play();
 
-                MessageBox.Show("Vous avez gagné ! voulez vous rejouer?");
+                MessageBox.Show("Vous avez gagné !");
 
                 partieTerminee = true;
-                Application.Current.Shutdown();
 
             }
         }

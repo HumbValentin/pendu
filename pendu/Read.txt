@@ -12,12 +12,13 @@ Retours :
 - Matt :  le chronomètre est stressant.
 - Yanis :   souhaite pouvoir relancer une partie et quitter le jeu. Il remarque également la présence d'un son de défaite, mais l'absence d'un son de victoire.
 - Maelyne :   remarque le manque d'animations.
+- Raphaël :   souhaite que l'image de fond change en fonction du nombre d'essais restants.
 
 Corrections et améliorations :
 
 À la suite des retours des testeurs, plusieurs améliorations ont été apportées au jeu :
 
-- Le chronomètre, déjà implémenté dans le code mais inutilisé, a été identifié.
+- Le chronomètre, déjà implémenté dans le code, a été désactivé.
 - Les fonctionnalités permettant de relancer une partie et de quitter le jeu ont été ajoutées.
 - Il est désormais possible de relancer une partie après une victoire comme après une défaite.
 - L'image de fond change en fonction du nombre d'essais restants.
