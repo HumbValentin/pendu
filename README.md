@@ -1,31 +1,85 @@
-Projet de pendu – Univers Hollow Knight
+# 🎮 La Malédiction du Pendu
 
+**Un jeu de pendu inspiré de l'univers de Hollow Knight, développé en C# avec Visual Studio Community.**
 
-Objectif du projet :
+## 🌿 Présentation du projet
 
-Développer un jeu de pendu inspiré de l'univers de *Hollow Knight*.
+La Malédiction du Pendu est un jeu de lettres reprenant le principe classique du pendu, revisité dans l'univers sombre et mystérieux de [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/).
 
-Le but du jeu est de retrouver des mots en sélectionnant des lettres. Les mots proposés sont en lien avec l'univers du jeu. Le joueur doit réussir à trouver le mot dans un nombre limité d'essais.
+Le joueur doit retrouver des mots liés à l'univers du jeu en sélectionnant les lettres proposées à l'écran. Chaque erreur réduit le nombre d'essais disponibles et fait progressivement évoluer l'environnement visuel.
 
-Retours :
+L'objectif est de retrouver le mot avant d'épuiser tous ses essais !
 
-- Matt :  le chronomètre est stressant.
-- Yanis :   souhaite pouvoir relancer une partie et quitter le jeu. Il remarque également la présence d'un son de défaite, mais l'absence d'un son de victoire.
-- Maelyne :   remarque le manque d'animations.
+## 🖼️ Aperçu du jeu
 
-Corrections et améliorations :
+![La Malédiction du Pendu](screenshot.png)
 
-À la suite des retours des testeurs, plusieurs améliorations ont été apportées au jeu :
+## ✨ Fonctionnalités
 
-- Le chronomètre, déjà implémenté dans le code mais inutilisé, a été identifié.
-- Les fonctionnalités permettant de relancer une partie et de quitter le jeu ont été ajoutées.
-- Il est désormais possible de relancer une partie après une victoire comme après une défaite.
-- L'image de fond change en fonction du nombre d'essais restants.
-- Un son de défaite ainsi qu'un son de victoire ont été ajoutés.
-- Les boutons changent de couleur en fonction de la validité de la lettre sélectionnée.
-- La lisibilité de l'interface a été améliorée.
-- Le code a été optimisé et rendu plus lisible.
+- **Thème Hollow Knight :** interface graphique et mots inspirés de l'univers du jeu.
+- **Sélection des lettres :** clavier interactif permettant de proposer des lettres.
+- **Gestion des erreurs :** les essais restants sont décomptés à chaque mauvaise réponse.
+- **Environnements évolutifs :** l'image de fond change selon le nombre d'essais restants.
+- **Effets sonores :** sons distincts pour les victoires et les défaites.
+- **Relancer une partie :** possibilité de recommencer après une victoire ou une défaite.
+- **Quitter le jeu :** bouton dédié pour fermer l'application.
+- **Interface dynamique :** les boutons changent de couleur selon la validité des lettres sélectionnées.
 
-Problème persistant :
+## 🛠️ Technologies utilisées
 
-La taille limite des mots reste inadaptée et nécessite encore des ajustements afin d'améliorer l'expérience de jeu.
+| Technologie | Utilisation |
+|---|---|
+| C# | Programmation du jeu |
+| WPF / XAML | Interface graphique |
+| Visual Studio Community | Environnement de développement |
+| .NET | Exécution de l'application |
+
+## 🎯 Objectifs du développement
+
+Ce projet a été réalisé dans le but de mettre en pratique plusieurs notions de programmation :
+
+- Manipulation de chaînes de caractères.
+- Lecture et exploitation de fichiers texte.
+- Utilisation de listes et de tableaux.
+- Conditions et boucles.
+- Gestion des événements et interactions utilisateur.
+- Organisation et optimisation du code.
+- Gestion des ressources multimédias (images et sons).
+
+## 🔄 Évolutions du projet
+
+À la suite de plusieurs phases de test, différentes améliorations ont été apportées :
+
+- Ajout des fonctionnalités de relance et de fermeture.
+- Ajout d'un son de victoire.
+- Modification dynamique des arrière-plans.
+- Amélioration de la lisibilité de l'interface.
+- Réorganisation et optimisation du code.
+
+## ⚠️ Améliorations restantes
+
+- Ajuster la taille maximale des mots afin de garantir leur affichage correct.
+- Enrichir les animations de l'interface.
+- Continuer à améliorer l'expérience utilisateur.
+
+## 🚀 Installation et lancement
+
+1. Cloner le dépôt GitHub :
+
+   ```bash
+
+   ```
+
+2. Ouvrir le fichier solution `.sln` dans Visual Studio Community.
+3. Vérifier que les composants nécessaires au développement WPF sont installés.
+4. Compiler et lancer le projet.
+
+## 👤 Auteur
+
+**Valentin Humbert**
+
+Projet personnel de développement réalisé avec C# et WPF.
+
+---
+
+*Inspiré de l'univers de Hollow Knight, développé par Team Cherry.*
