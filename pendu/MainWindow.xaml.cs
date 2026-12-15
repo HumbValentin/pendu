@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Linq.Expressions;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
@@ -210,10 +211,21 @@ namespace pendu
                 playMamusique.Play();
 
                 MessageBox.Show("Vous avez gagné !");
-                btn.IsEnabled = false;
+
+                DisableButtons();
 
                 partieTerminee = true;
 
+                return;
+
+            }
+        }
+
+        public void DisableButtons() // stoper les boutons après la fin de la partie
+        {
+            foreach (Button btn in Grd_Keypad.Children.OfType<Button>())
+            {
+                btn.IsEnabled = false;
             }
         }
 
@@ -265,10 +277,8 @@ namespace pendu
                     playMamusique.Play();
                     
                     MessageBox.Show("Vous avez perdu ! Le mot était : " + motAleatoire);
-                    foreach (Button btn in Grd_Keypad.Children.OfType<Button>())
-                    {
-                        btn.IsEnabled = false;
-                    }
+
+                    DisableButtons();
 
                     partieTerminee = true;
 
