@@ -12,7 +12,8 @@ L'objectif est de retrouver le mot avant d'épuiser tous ses essais !
 
 ## 🖼️ Aperçu du jeu
 
-![La Malédiction du Pendu](screenshot.png)
+<img width="777" height="405" alt="Capture d&#39;écran 2026-12-15 114610" src="https://github.com/user-attachments/assets/c667d45e-63bd-4240-aec2-2cc1bbecd25c" />
+
 
 ## ✨ Fonctionnalités
 
@@ -67,7 +68,7 @@ Ce projet a été réalisé dans le but de mettre en pratique plusieurs notions 
 1. Cloner le dépôt GitHub :
 
    ```bash
-
+   https://github.com/HumbValentin/pendu.git
    ```
 
 2. Ouvrir le fichier solution `.sln` dans Visual Studio Community.
