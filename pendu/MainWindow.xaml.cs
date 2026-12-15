@@ -111,6 +111,7 @@ namespace pendu
 
         public void StartGame()
         {
+            partieTerminee = false;
 
             //Reset the game Background
             ImageBrush nouveauBackground = new ImageBrush();
@@ -209,6 +210,7 @@ namespace pendu
                 playMamusique.Play();
 
                 MessageBox.Show("Vous avez gagné !");
+                btn.IsEnabled = false;
 
                 partieTerminee = true;
 
@@ -261,8 +263,14 @@ namespace pendu
                     var uri = new Uri(@"Resource/Sound/spongebob-fail.mp3", UriKind.Relative);
                     playMamusique.Open(uri);
                     playMamusique.Play();
-                    partieTerminee = true;
+                    
                     MessageBox.Show("Vous avez perdu ! Le mot était : " + motAleatoire);
+                    foreach (Button btn in Grd_Keypad.Children.OfType<Button>())
+                    {
+                        btn.IsEnabled = false;
+                    }
+
+                    partieTerminee = true;
 
                     break;
             }
